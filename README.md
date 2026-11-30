@@ -80,9 +80,9 @@ Old `def`/`function` behavior is unchanged.
 
 demo.lisp walks through every extension. Running it also demonstrates `load`.
 
-    printf '(load "demo.lisp")\nPreston\n' | ./repl
+    printf '(load "tests/demo.lisp")\nPreston\n' | ./repl
 
-or interactively: run ./repl, type (load "demo.lisp"), and answer the name prompt.
+or interactively: run ./repl, type (load "tests/demo.lisp"), and answer the name prompt.
  
 
 ## Test Output: 
