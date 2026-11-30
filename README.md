@@ -76,6 +76,15 @@ Malformed input prints an error and the loop continues.
 Calls in tail position run in a loop instead of recursing, so deep recursion doesn't overflow the stack.
 Old `def`/`function` behavior is unchanged.
 
+## Demo
+
+demo.lisp walks through every extension. Running it also demonstrates `load`.
+
+    printf '(load "demo.lisp")\nPreston\n' | ./repl
+
+or interactively: run ./repl, type (load "demo.lisp"), and answer the name prompt.
+ 
+
 ## Test Output: 
 
 pslum@PrestonsLaptop /cygdrive/d/academics/CS-403/projects/lisp-interpreter-cpp
